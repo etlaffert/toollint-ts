@@ -1,0 +1,18 @@
+{
+  "name": "toollint-ts",
+  "version": "0.1.0",
+  "description": "Lint tool-calling JSON schemas for missing required fields.",
+  "type": "module",
+  "author": "etlaffert",
+  "license": "MIT",
+  "bin": {
+    "toollint": "src/cli.ts"
+  },
+  "scripts": {
+    "start": "node --experimental-strip-types src/cli.ts",
+    "test": "node --experimental-strip-types --test tests/*.test.ts"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
